@@ -1,6 +1,5 @@
-fastapi
-uvicorn
-python-multipart
-pillow
-python-dotenv
-google-genai
+Flask
+Flask-Cors
+tensorflow
+numpy
+Pillow
